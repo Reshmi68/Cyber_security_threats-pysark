@@ -1,0 +1,501 @@
+Threat_ID,Threat_Type,Threat_Name,Target_System,Severity_Level,Attack_Vector,Detection_Date,Status,Country_Origin,IOC
+T1000,DDoS,BadRabbit,Network,High,Malicious Link,2024-11-19,Ongoing,Iran,4.213.230.159
+T1001,Ransomware,Ryuk,Windows,Low,Web,2023-12-07,Open,North Korea,64.227.166.77
+T1002,DDoS,Emotet,Web Application,Low,Malicious Link,2021-07-16,Mitigated,UK,32.32.4.12
+T1003,Phishing,Dridex,Linux,Critical,Email,2021-08-25,Ongoing,UK,64.150.119.117
+T1004,Spyware,TrickBot,Windows,Medium,Web,2022-03-30,Ongoing,UK,98.57.182.237
+T1005,Spyware,Dridex,Windows,Medium,Network,2025-06-30,Open,North Korea,29.42.151.42
+T1006,Ransomware,TrickBot,Web Application,Medium,Social Engineering,2025-05-26,Resolved,France,4.52.135.197
+T1007,APT,BadRabbit,MacOS,High,Malicious Link,2022-12-17,Mitigated,Russia,91.254.163.161
+T1008,APT,BadRabbit,Windows,Medium,USB,2021-09-18,Ongoing,Brazil,20.224.211.145
+T1009,APT,Zeus,IoT,Low,Web,2021-01-08,Mitigated,Brazil,125.77.145.174
+T1010,DDoS,WannaCry,Network,Low,Web,2022-01-03,Ongoing,China,191.247.177.32
+T1011,Insider Threat,Ryuk,Linux,High,Social Engineering,2023-01-03,Resolved,Germany,1.47.240.226
+T1012,Spyware,Zeus,Linux,Low,Web,2025-05-10,Mitigated,Russia,214.223.178.140
+T1013,Malware,NotPetya,MacOS,Low,USB,2023-02-13,Resolved,India,123.18.33.166
+T1014,Malware,Locky,MacOS,Critical,Malicious Link,2023-03-16,Resolved,Brazil,180.168.204.47
+T1015,DDoS,BadRabbit,Windows,Critical,Web,2023-07-08,Ongoing,Brazil,37.69.29.211
+T1016,Malware,Dridex,Network,Critical,Network,2024-10-24,Resolved,Brazil,182.76.58.229
+T1017,Malware,BadRabbit,Linux,Medium,USB,2021-06-06,Open,Germany,78.252.166.2
+T1018,Ransomware,Locky,Network,Critical,Malicious Link,2023-03-20,Ongoing,USA,219.232.35.93
+T1019,Insider Threat,Ryuk,Web Application,Medium,Network,2023-08-06,Resolved,Iran,201.85.191.158
+T1020,APT,Locky,Windows,Critical,Web,2022-10-03,Mitigated,Germany,11.14.16.73
+T1021,Insider Threat,Emotet,Windows,Critical,Email,2023-10-08,Resolved,Russia,135.133.185.168
+T1022,Insider Threat,Emotet,Linux,Low,Web,2024-01-26,Ongoing,Germany,51.102.223.153
+T1023,Ransomware,Locky,Windows,Low,Email,2020-12-07,Ongoing,North Korea,153.72.45.137
+T1024,DDoS,TrickBot,Network,High,Malicious Link,2023-11-11,Mitigated,Germany,177.156.13.188
+T1025,Malware,WannaCry,Network,High,USB,2025-09-28,Ongoing,Iran,27.70.115.174
+T1026,Spyware,WannaCry,Network,Critical,Network,2024-10-22,Resolved,Iran,52.203.141.150
+T1027,APT,Emotet,IoT,Medium,Network,2023-11-16,Ongoing,USA,146.172.194.184
+T1028,Ransomware,Locky,Network,High,USB,2025-03-27,Mitigated,France,31.149.52.34
+T1029,Ransomware,Dridex,IoT,Low,Social Engineering,2024-06-05,Open,USA,106.70.243.31
+T1030,Ransomware,Ryuk,Web Application,Critical,Web,2022-03-24,Resolved,China,204.99.97.107
+T1031,DDoS,Ryuk,IoT,Low,USB,2021-02-06,Ongoing,Russia,121.3.166.174
+T1032,DDoS,Ryuk,Network,Medium,Network,2023-10-09,Resolved,Russia,84.11.75.20
+T1033,Spyware,TrickBot,Linux,Medium,USB,2023-07-03,Open,Russia,92.102.77.251
+T1034,Phishing,Zeus,Network,Critical,USB,2025-04-28,Ongoing,UK,165.78.176.211
+T1035,Insider Threat,Ryuk,Windows,Medium,USB,2020-12-15,Ongoing,India,30.131.156.18
+T1036,DDoS,TrickBot,Web Application,High,Email,2021-11-08,Mitigated,Germany,174.76.206.92
+T1037,Insider Threat,Dridex,MacOS,Medium,Email,2021-02-07,Ongoing,India,67.0.205.113
+T1038,Spyware,WannaCry,Linux,Medium,Malicious Link,2023-01-28,Resolved,Iran,108.255.124.82
+T1039,Ransomware,BadRabbit,MacOS,Low,USB,2025-01-04,Open,Iran,220.184.30.166
+T1040,APT,TrickBot,IoT,Medium,Email,2022-05-24,Resolved,Iran,114.238.82.180
+T1041,Malware,Locky,Linux,Medium,Network,2023-10-18,Mitigated,USA,62.51.144.50
+T1042,Ransomware,Ryuk,Network,High,Social Engineering,2023-11-09,Mitigated,UK,166.252.179.52
+T1043,DDoS,Locky,IoT,High,Social Engineering,2025-08-21,Open,UK,100.158.121.58
+T1044,Malware,Ryuk,IoT,Medium,Social Engineering,2023-04-02,Open,North Korea,196.20.217.238
+T1045,Phishing,Ryuk,IoT,High,Network,2025-08-20,Resolved,Brazil,208.130.167.216
+T1046,APT,BadRabbit,Linux,Critical,Email,2022-08-25,Ongoing,UK,51.20.20.143
+T1047,Insider Threat,TrickBot,Web Application,High,Web,2023-03-22,Mitigated,India,70.21.86.55
+T1048,Malware,BadRabbit,Network,Medium,USB,2021-02-27,Resolved,UK,204.95.92.121
+T1049,Malware,Locky,Web Application,Medium,Malicious Link,2021-10-03,Open,USA,110.38.135.184
+T1050,APT,BadRabbit,IoT,High,Web,2023-01-30,Mitigated,France,201.139.104.81
+T1051,Phishing,Dridex,Linux,Low,Malicious Link,2022-12-17,Open,Brazil,109.251.139.236
+T1052,DDoS,Zeus,IoT,Critical,Social Engineering,2025-06-02,Resolved,Brazil,62.244.54.96
+T1053,Spyware,TrickBot,Network,Low,Email,2020-10-19,Resolved,USA,143.213.215.68
+T1054,APT,NotPetya,Windows,High,USB,2024-09-22,Ongoing,USA,49.122.73.97
+T1055,Spyware,Ryuk,Linux,Critical,Email,2025-06-19,Mitigated,Brazil,20.2.50.109
+T1056,Phishing,WannaCry,MacOS,High,Social Engineering,2022-07-22,Ongoing,Iran,172.230.44.248
+T1057,Ransomware,BadRabbit,Network,High,Network,2021-08-18,Mitigated,Germany,30.230.217.200
+T1058,DDoS,Dridex,Web Application,Medium,Network,2020-12-01,Resolved,France,197.167.205.113
+T1059,APT,BadRabbit,Network,High,Social Engineering,2024-11-13,Resolved,China,59.2.10.104
+T1060,Phishing,Zeus,Linux,Low,Network,2021-03-10,Resolved,Germany,22.138.16.70
+T1061,Malware,BadRabbit,MacOS,Critical,USB,2024-11-23,Mitigated,China,34.126.37.139
+T1062,Phishing,BadRabbit,Linux,Low,Email,2024-04-14,Resolved,UK,166.60.57.92
+T1063,Spyware,WannaCry,Linux,High,Email,2023-04-04,Ongoing,Russia,122.106.136.214
+T1064,Phishing,Emotet,Network,Low,Social Engineering,2023-08-20,Open,Germany,198.110.203.250
+T1065,Spyware,BadRabbit,IoT,Critical,Social Engineering,2025-06-06,Resolved,India,31.190.30.198
+T1066,DDoS,WannaCry,IoT,Critical,Social Engineering,2021-07-17,Ongoing,China,114.37.86.43
+T1067,Spyware,Zeus,Web Application,Critical,Malicious Link,2020-12-09,Resolved,UK,159.241.2.197
+T1068,Insider Threat,TrickBot,MacOS,Critical,Network,2024-10-23,Open,Iran,13.57.121.166
+T1069,Insider Threat,WannaCry,MacOS,Medium,Email,2023-07-24,Mitigated,North Korea,75.75.119.14
+T1070,APT,BadRabbit,MacOS,High,Social Engineering,2021-10-14,Ongoing,France,133.183.137.127
+T1071,APT,NotPetya,Network,High,Social Engineering,2022-07-07,Mitigated,Brazil,69.210.8.82
+T1072,Ransomware,Ryuk,IoT,Medium,Email,2023-11-25,Mitigated,China,16.91.216.43
+T1073,Insider Threat,Zeus,MacOS,High,Network,2021-09-08,Open,France,116.195.192.112
+T1074,Insider Threat,Dridex,Web Application,Low,Network,2022-05-22,Open,Brazil,220.157.117.225
+T1075,Malware,NotPetya,MacOS,Medium,Social Engineering,2025-04-10,Open,UK,47.247.138.75
+T1076,DDoS,Ryuk,Web Application,Critical,Malicious Link,2022-01-16,Open,Germany,95.162.131.175
+T1077,APT,Emotet,Web Application,High,USB,2021-04-04,Open,China,21.74.214.93
+T1078,DDoS,Emotet,IoT,Critical,Social Engineering,2023-02-26,Mitigated,Germany,41.41.45.31
+T1079,DDoS,Emotet,Web Application,Low,Email,2023-09-30,Resolved,USA,29.41.122.90
+T1080,Malware,NotPetya,Web Application,Medium,Social Engineering,2024-03-27,Ongoing,North Korea,173.193.6.221
+T1081,Ransomware,TrickBot,Linux,Critical,USB,2025-07-08,Ongoing,France,167.73.181.207
+T1082,Spyware,Dridex,Web Application,Low,Email,2025-02-11,Resolved,UK,139.165.30.18
+T1083,APT,Ryuk,IoT,Medium,Social Engineering,2024-03-16,Open,Iran,92.92.73.93
+T1084,Spyware,NotPetya,IoT,Low,Web,2025-05-26,Open,USA,143.145.28.64
+T1085,DDoS,Ryuk,Network,Critical,USB,2023-05-27,Resolved,Iran,80.45.81.230
+T1086,Malware,BadRabbit,MacOS,Low,Network,2024-08-11,Resolved,France,36.9.50.21
+T1087,Spyware,NotPetya,IoT,High,Email,2021-07-05,Mitigated,France,220.28.84.170
+T1088,Malware,Zeus,Linux,Low,Malicious Link,2020-12-26,Ongoing,Russia,41.67.116.77
+T1089,Ransomware,BadRabbit,Web Application,High,Social Engineering,2022-10-15,Ongoing,USA,90.159.59.227
+T1090,DDoS,Dridex,Network,High,USB,2021-04-15,Resolved,Iran,129.234.109.29
+T1091,Insider Threat,Zeus,Web Application,Medium,Web,2024-05-04,Ongoing,Russia,131.14.251.23
+T1092,Malware,BadRabbit,Windows,Medium,Network,2020-10-10,Open,Germany,165.244.55.99
+T1093,DDoS,Locky,Windows,Critical,Malicious Link,2021-01-29,Open,Germany,157.247.119.195
+T1094,Malware,Emotet,Network,Medium,Email,2023-05-11,Open,Germany,1.190.162.57
+T1095,Malware,Locky,Linux,High,Network,2024-04-29,Mitigated,North Korea,208.39.76.32
+T1096,Malware,Locky,IoT,High,Network,2022-12-30,Mitigated,France,83.66.120.252
+T1097,Phishing,Zeus,MacOS,High,Email,2025-03-15,Mitigated,India,31.6.111.88
+T1098,APT,Emotet,Web Application,Low,Social Engineering,2023-08-06,Open,USA,27.226.137.235
+T1099,Insider Threat,Zeus,Windows,Medium,Malicious Link,2024-06-09,Ongoing,UK,27.175.116.2
+T1100,Insider Threat,WannaCry,Linux,Medium,Social Engineering,2021-10-04,Ongoing,India,62.232.67.43
+T1101,APT,Zeus,Windows,Low,Social Engineering,2022-07-22,Open,Brazil,173.145.206.170
+T1102,Phishing,Ryuk,MacOS,High,USB,2023-01-30,Ongoing,France,1.233.89.183
+T1103,Insider Threat,BadRabbit,Windows,Critical,USB,2020-11-02,Open,Iran,155.155.129.201
+T1104,Malware,Zeus,Network,High,Network,2020-10-11,Resolved,UK,161.150.1.36
+T1105,Malware,Locky,IoT,Low,Email,2022-03-25,Mitigated,France,49.96.24.130
+T1106,Insider Threat,Ryuk,Web Application,Critical,Social Engineering,2024-07-27,Mitigated,Iran,210.27.81.18
+T1107,Insider Threat,Ryuk,Linux,Low,Social Engineering,2025-03-29,Resolved,Iran,211.192.60.49
+T1108,Phishing,BadRabbit,Windows,Low,Network,2025-04-21,Resolved,India,139.45.76.30
+T1109,Insider Threat,BadRabbit,Web Application,Medium,USB,2021-08-05,Ongoing,France,14.154.78.91
+T1110,Spyware,Ryuk,MacOS,Critical,Web,2021-04-07,Mitigated,USA,80.64.44.176
+T1111,Phishing,Locky,Linux,Medium,Web,2021-05-01,Open,North Korea,31.83.15.222
+T1112,APT,Locky,Network,Critical,USB,2025-03-10,Resolved,India,28.37.50.108
+T1113,APT,TrickBot,IoT,High,USB,2023-12-28,Ongoing,China,109.55.252.67
+T1114,Phishing,Zeus,IoT,Medium,Network,2024-05-27,Mitigated,Russia,16.132.140.137
+T1115,Malware,NotPetya,Linux,High,Malicious Link,2023-04-22,Open,North Korea,164.101.105.129
+T1116,Malware,Zeus,Network,Medium,Social Engineering,2025-07-24,Open,Russia,138.35.13.221
+T1117,Spyware,Locky,Network,Critical,USB,2023-09-14,Resolved,France,163.71.181.169
+T1118,Ransomware,NotPetya,MacOS,Medium,Email,2024-08-23,Resolved,France,83.255.197.58
+T1119,DDoS,Locky,Linux,Medium,Malicious Link,2022-05-04,Resolved,Brazil,9.205.114.50
+T1120,Malware,Zeus,MacOS,Critical,Email,2022-01-06,Open,France,134.22.253.88
+T1121,Phishing,TrickBot,Linux,High,Network,2021-02-08,Mitigated,Germany,115.204.62.203
+T1122,Ransomware,Ryuk,IoT,Low,Network,2023-06-03,Mitigated,North Korea,82.214.180.185
+T1123,Phishing,Dridex,Web Application,Critical,Network,2023-02-15,Ongoing,China,203.138.63.188
+T1124,Insider Threat,Dridex,Web Application,Low,Email,2023-10-17,Open,North Korea,151.92.182.87
+T1125,Phishing,Dridex,Web Application,Low,Web,2021-08-16,Mitigated,France,144.141.164.210
+T1126,Malware,Emotet,IoT,Critical,Malicious Link,2021-07-16,Ongoing,USA,158.214.28.63
+T1127,Ransomware,Locky,IoT,Low,Network,2025-01-06,Mitigated,China,27.98.150.57
+T1128,Spyware,NotPetya,MacOS,Critical,USB,2021-06-06,Open,China,160.3.21.71
+T1129,Phishing,Zeus,Web Application,Critical,Network,2023-07-18,Ongoing,Germany,5.100.66.99
+T1130,Phishing,TrickBot,IoT,Critical,Network,2021-03-02,Resolved,Russia,104.178.114.87
+T1131,Malware,Zeus,MacOS,Medium,USB,2023-11-22,Mitigated,Brazil,32.196.197.235
+T1132,Spyware,Emotet,Linux,Critical,Malicious Link,2025-05-01,Mitigated,Russia,41.171.243.41
+T1133,Spyware,Emotet,IoT,High,Web,2021-12-22,Resolved,Iran,182.235.17.63
+T1134,Phishing,Ryuk,MacOS,Critical,Malicious Link,2021-01-29,Open,India,120.63.125.110
+T1135,Insider Threat,Zeus,Windows,Medium,USB,2023-08-12,Open,Brazil,155.137.120.204
+T1136,Spyware,WannaCry,Network,Medium,Social Engineering,2021-05-06,Resolved,France,34.92.22.98
+T1137,DDoS,Dridex,MacOS,Low,Email,2025-09-16,Open,India,44.236.231.0
+T1138,APT,Ryuk,Network,Critical,Malicious Link,2024-11-23,Ongoing,Russia,93.208.8.26
+T1139,Malware,Locky,Linux,Critical,USB,2025-08-22,Mitigated,Russia,111.134.52.172
+T1140,Phishing,Ryuk,Windows,Medium,Web,2021-01-22,Mitigated,Russia,83.41.209.15
+T1141,Phishing,Locky,IoT,Medium,USB,2025-04-13,Ongoing,Brazil,188.145.25.94
+T1142,Spyware,Dridex,Network,High,Email,2021-03-09,Ongoing,Russia,153.217.174.38
+T1143,APT,Emotet,Web Application,Medium,Malicious Link,2021-11-21,Mitigated,India,103.238.57.3
+T1144,Phishing,WannaCry,Linux,Low,Network,2020-11-28,Open,Germany,165.157.20.21
+T1145,DDoS,NotPetya,IoT,Critical,USB,2025-02-01,Mitigated,India,99.205.53.235
+T1146,Insider Threat,Emotet,MacOS,Medium,Network,2024-12-29,Open,UK,82.215.154.108
+T1147,DDoS,NotPetya,MacOS,Medium,Social Engineering,2025-05-01,Mitigated,Iran,146.26.197.67
+T1148,Insider Threat,Locky,Network,High,Network,2021-04-11,Resolved,UK,154.231.38.187
+T1149,APT,Zeus,MacOS,Low,USB,2022-07-24,Mitigated,UK,97.34.73.233
+T1150,Malware,Emotet,Web Application,Critical,Email,2024-08-04,Ongoing,China,96.69.186.251
+T1151,Phishing,Ryuk,Linux,High,Web,2024-03-07,Ongoing,France,188.137.126.93
+T1152,Malware,TrickBot,Network,Low,Network,2023-12-03,Mitigated,Germany,159.95.251.153
+T1153,DDoS,Ryuk,MacOS,Critical,Malicious Link,2022-03-22,Ongoing,China,165.173.85.77
+T1154,Phishing,Emotet,Windows,High,Network,2023-01-13,Ongoing,USA,201.107.33.86
+T1155,Spyware,TrickBot,Network,Low,Web,2022-04-22,Open,France,7.151.24.32
+T1156,Phishing,NotPetya,IoT,Critical,Malicious Link,2022-06-04,Open,North Korea,154.1.241.182
+T1157,APT,Ryuk,IoT,Medium,Web,2021-06-28,Ongoing,Russia,208.152.219.207
+T1158,APT,Dridex,MacOS,Medium,Malicious Link,2025-03-17,Resolved,UK,63.124.29.206
+T1159,DDoS,Locky,MacOS,Low,USB,2024-03-25,Open,China,102.226.213.54
+T1160,DDoS,Emotet,Windows,Critical,Social Engineering,2021-11-10,Ongoing,Germany,114.65.33.196
+T1161,APT,TrickBot,Windows,Medium,Network,2022-06-09,Mitigated,China,100.165.98.52
+T1162,DDoS,Zeus,Windows,Critical,Malicious Link,2022-07-27,Ongoing,Germany,120.222.27.211
+T1163,APT,WannaCry,Web Application,High,Email,2025-05-18,Resolved,USA,199.151.183.164
+T1164,Spyware,NotPetya,MacOS,Low,Web,2021-10-05,Mitigated,Iran,166.202.45.70
+T1165,Insider Threat,BadRabbit,Linux,High,Network,2021-05-11,Ongoing,UK,11.226.192.102
+T1166,DDoS,BadRabbit,Network,High,Web,2020-10-21,Resolved,Russia,6.253.170.1
+T1167,Ransomware,Ryuk,Web Application,Low,Social Engineering,2023-10-09,Open,Russia,72.230.131.60
+T1168,Ransomware,Ryuk,Network,Critical,Web,2025-04-02,Resolved,USA,152.6.65.48
+T1169,DDoS,TrickBot,Network,Medium,Network,2022-01-08,Resolved,India,154.160.181.134
+T1170,Malware,Ryuk,Windows,Medium,Network,2020-11-27,Open,Russia,9.171.221.79
+T1171,Malware,NotPetya,IoT,Low,USB,2020-11-03,Resolved,Germany,205.22.214.108
+T1172,APT,BadRabbit,Windows,Low,Social Engineering,2022-04-06,Ongoing,China,123.90.189.25
+T1173,Malware,BadRabbit,Network,High,Social Engineering,2021-02-08,Resolved,USA,171.255.123.224
+T1174,APT,BadRabbit,Web Application,High,Web,2022-10-17,Mitigated,USA,195.88.27.103
+T1175,Phishing,WannaCry,Network,Critical,Email,2022-10-20,Mitigated,Russia,73.159.247.159
+T1176,Phishing,BadRabbit,Network,Low,Social Engineering,2021-10-08,Resolved,Russia,18.120.119.218
+T1177,Phishing,Dridex,Linux,High,Network,2023-11-17,Ongoing,UK,136.0.162.221
+T1178,Spyware,BadRabbit,Linux,Low,Web,2023-10-17,Mitigated,Brazil,187.176.51.58
+T1179,Malware,BadRabbit,MacOS,High,Network,2023-07-17,Ongoing,France,129.59.215.120
+T1180,Spyware,Zeus,Network,Critical,Social Engineering,2021-11-03,Ongoing,UK,193.225.255.150
+T1181,Insider Threat,Dridex,MacOS,Medium,Network,2023-06-21,Open,USA,102.217.241.121
+T1182,Insider Threat,Ryuk,MacOS,Medium,Web,2021-03-22,Resolved,Iran,169.173.235.238
+T1183,Insider Threat,Emotet,Windows,Low,Email,2022-06-09,Open,Iran,175.107.88.79
+T1184,Phishing,NotPetya,MacOS,High,Social Engineering,2023-08-12,Open,Brazil,97.63.147.67
+T1185,DDoS,WannaCry,Network,Medium,Network,2022-06-14,Resolved,UK,137.134.175.195
+T1186,APT,Zeus,IoT,Low,Email,2022-05-27,Mitigated,Brazil,131.33.15.207
+T1187,APT,Emotet,Linux,High,Email,2021-03-17,Ongoing,Russia,190.121.251.2
+T1188,Spyware,Emotet,IoT,Low,Web,2021-12-16,Open,UK,165.250.214.197
+T1189,APT,BadRabbit,Linux,Critical,Network,2022-08-19,Open,China,196.187.159.147
+T1190,Phishing,Emotet,Network,Critical,Malicious Link,2022-07-14,Resolved,UK,144.233.146.209
+T1191,APT,WannaCry,Web Application,Medium,USB,2023-07-17,Open,China,194.178.238.77
+T1192,Spyware,NotPetya,Linux,Medium,Social Engineering,2023-06-13,Ongoing,France,40.71.125.147
+T1193,Spyware,NotPetya,Network,Low,USB,2023-12-10,Open,Brazil,149.112.230.14
+T1194,Spyware,Emotet,Windows,Low,Social Engineering,2025-06-19,Ongoing,Brazil,138.134.124.119
+T1195,APT,TrickBot,Windows,Medium,Malicious Link,2021-01-17,Resolved,Germany,171.73.1.204
+T1196,Insider Threat,WannaCry,MacOS,Critical,Social Engineering,2021-05-03,Open,China,4.80.204.245
+T1197,Ransomware,Ryuk,Network,High,USB,2025-04-11,Ongoing,India,3.95.229.98
+T1198,Phishing,Dridex,IoT,Low,USB,2023-07-16,Ongoing,North Korea,202.86.133.110
+T1199,Spyware,WannaCry,Network,Critical,Email,2025-09-02,Open,Germany,175.184.227.104
+T1200,DDoS,NotPetya,Windows,Medium,Malicious Link,2025-07-21,Open,North Korea,102.27.83.248
+T1201,Insider Threat,Locky,Windows,Low,Network,2025-01-22,Resolved,USA,30.29.165.90
+T1202,Spyware,Zeus,Linux,Low,USB,2023-10-26,Ongoing,North Korea,207.64.216.32
+T1203,Spyware,Dridex,Web Application,Low,Web,2023-09-23,Ongoing,Iran,33.110.121.132
+T1204,DDoS,Emotet,Linux,Medium,Network,2024-01-14,Resolved,China,96.5.252.170
+T1205,Spyware,Emotet,Network,Critical,Network,2022-06-08,Resolved,India,35.21.218.56
+T1206,Spyware,Ryuk,Linux,Critical,Social Engineering,2023-02-01,Resolved,India,101.96.239.141
+T1207,Malware,Dridex,Linux,Medium,Network,2024-08-28,Resolved,Germany,162.159.196.193
+T1208,Malware,WannaCry,Network,High,Social Engineering,2023-01-21,Ongoing,Russia,90.199.103.23
+T1209,Phishing,WannaCry,Web Application,High,Email,2023-03-13,Ongoing,India,118.193.234.205
+T1210,Ransomware,Dridex,Windows,High,Network,2024-03-15,Open,UK,203.49.252.144
+T1211,Insider Threat,WannaCry,MacOS,Medium,Email,2021-05-27,Open,Brazil,137.8.67.189
+T1212,Phishing,Dridex,IoT,Critical,Social Engineering,2025-07-13,Open,France,200.34.180.133
+T1213,APT,Zeus,IoT,Critical,Malicious Link,2022-02-05,Resolved,North Korea,193.67.43.152
+T1214,Insider Threat,Dridex,Linux,Critical,Social Engineering,2024-02-27,Mitigated,Germany,149.90.170.128
+T1215,Malware,Emotet,IoT,Medium,Email,2023-12-16,Open,India,96.151.171.190
+T1216,Malware,Zeus,MacOS,Low,USB,2022-10-01,Open,Brazil,162.224.118.147
+T1217,Malware,Zeus,Network,Critical,Malicious Link,2025-07-17,Open,Brazil,196.219.228.155
+T1218,Malware,WannaCry,Windows,Low,USB,2022-12-19,Ongoing,USA,111.130.92.124
+T1219,Malware,Emotet,Linux,Low,Social Engineering,2021-10-10,Ongoing,China,10.77.196.111
+T1220,Spyware,Ryuk,IoT,Critical,USB,2022-02-24,Resolved,France,138.251.72.51
+T1221,Insider Threat,NotPetya,Web Application,High,Network,2024-11-17,Mitigated,Germany,140.209.49.51
+T1222,Malware,Locky,Linux,Low,Web,2025-09-16,Resolved,UK,4.170.98.106
+T1223,Malware,Ryuk,Network,Critical,Email,2023-11-14,Open,Germany,29.123.20.141
+T1224,Phishing,Ryuk,Network,Medium,USB,2022-10-05,Open,India,58.180.1.195
+T1225,APT,Dridex,IoT,Medium,Social Engineering,2022-03-11,Resolved,Brazil,48.211.116.195
+T1226,DDoS,Emotet,IoT,Low,Web,2022-07-23,Open,Iran,144.148.161.4
+T1227,DDoS,Locky,MacOS,High,USB,2024-12-15,Mitigated,Brazil,80.78.149.29
+T1228,Phishing,NotPetya,MacOS,Low,Email,2022-12-08,Mitigated,Iran,167.0.5.122
+T1229,DDoS,Locky,IoT,High,Email,2022-08-13,Open,UK,54.64.200.50
+T1230,Phishing,Dridex,Network,Low,USB,2021-05-31,Open,Russia,202.248.45.102
+T1231,Spyware,Emotet,Web Application,Low,USB,2024-11-23,Resolved,UK,22.77.253.65
+T1232,Insider Threat,Ryuk,Web Application,Critical,Email,2021-11-15,Resolved,USA,19.170.129.177
+T1233,Spyware,Emotet,Linux,High,Network,2025-05-05,Open,Iran,18.14.139.196
+T1234,Malware,NotPetya,Network,Low,Network,2022-01-29,Ongoing,France,161.39.187.93
+T1235,Insider Threat,NotPetya,Linux,Low,Malicious Link,2023-01-15,Mitigated,China,60.50.35.158
+T1236,Ransomware,NotPetya,Windows,Medium,Network,2023-08-10,Ongoing,Germany,183.175.26.28
+T1237,DDoS,TrickBot,IoT,High,Email,2022-07-15,Mitigated,Iran,107.125.150.220
+T1238,APT,WannaCry,Linux,High,Email,2024-03-23,Mitigated,France,223.143.195.162
+T1239,DDoS,TrickBot,IoT,Medium,Network,2023-06-19,Ongoing,Russia,116.55.126.98
+T1240,DDoS,Locky,Network,High,Network,2022-02-21,Open,China,154.205.134.178
+T1241,Malware,WannaCry,MacOS,High,Malicious Link,2024-09-27,Open,Germany,94.77.247.12
+T1242,Ransomware,BadRabbit,MacOS,Low,Network,2023-02-20,Mitigated,North Korea,104.42.241.88
+T1243,Ransomware,WannaCry,Windows,Critical,Web,2020-11-02,Resolved,North Korea,125.76.152.4
+T1244,Malware,BadRabbit,Network,Low,USB,2025-08-07,Ongoing,Germany,101.239.123.199
+T1245,Insider Threat,Zeus,Network,Critical,Email,2021-05-10,Resolved,Brazil,101.143.32.171
+T1246,DDoS,Zeus,Network,High,Social Engineering,2023-11-16,Mitigated,Russia,132.91.34.251
+T1247,Spyware,TrickBot,Windows,Critical,Malicious Link,2024-08-21,Open,Russia,20.214.9.11
+T1248,Malware,Ryuk,Windows,Low,Social Engineering,2022-06-06,Ongoing,North Korea,18.235.235.77
+T1249,Phishing,Ryuk,Web Application,Medium,Social Engineering,2024-01-11,Ongoing,UK,13.185.33.103
+T1250,Malware,Zeus,Linux,Critical,Social Engineering,2024-02-13,Mitigated,North Korea,5.13.223.100
+T1251,Insider Threat,BadRabbit,MacOS,High,USB,2024-02-29,Ongoing,China,190.239.135.75
+T1252,Spyware,Emotet,MacOS,High,Email,2025-04-08,Resolved,UK,153.5.167.145
+T1253,Malware,Ryuk,Web Application,High,Social Engineering,2022-09-11,Mitigated,Brazil,139.182.64.155
+T1254,Ransomware,Dridex,Linux,Medium,Web,2022-08-20,Resolved,North Korea,113.227.90.115
+T1255,APT,Locky,Windows,Medium,Email,2022-12-29,Mitigated,UK,56.102.13.109
+T1256,Malware,NotPetya,Linux,Medium,USB,2024-11-06,Mitigated,North Korea,165.201.127.155
+T1257,Phishing,NotPetya,MacOS,Low,Malicious Link,2025-06-29,Ongoing,France,43.138.27.217
+T1258,APT,Zeus,Windows,Critical,Social Engineering,2024-08-24,Mitigated,North Korea,17.241.131.194
+T1259,Ransomware,Locky,Linux,Medium,Web,2024-08-13,Mitigated,USA,213.186.204.137
+T1260,APT,BadRabbit,Web Application,Medium,Malicious Link,2022-11-27,Ongoing,Germany,223.116.213.105
+T1261,Phishing,Ryuk,Network,Critical,Network,2022-01-02,Open,North Korea,42.109.28.135
+T1262,Malware,Dridex,Web Application,High,Web,2023-09-27,Mitigated,Russia,139.11.99.21
+T1263,DDoS,BadRabbit,Web Application,Medium,Web,2020-10-21,Mitigated,France,34.65.244.48
+T1264,Ransomware,NotPetya,Linux,Low,USB,2025-07-03,Ongoing,China,79.150.34.20
+T1265,Insider Threat,Ryuk,Network,Low,Malicious Link,2021-05-03,Open,UK,108.7.231.88
+T1266,Malware,NotPetya,Network,Low,Email,2025-09-22,Open,North Korea,51.40.110.34
+T1267,Phishing,Zeus,IoT,Low,Network,2022-06-21,Resolved,North Korea,177.188.244.110
+T1268,Ransomware,BadRabbit,IoT,Critical,Malicious Link,2023-09-22,Mitigated,China,104.111.89.24
+T1269,Phishing,Locky,IoT,Critical,Network,2021-04-10,Mitigated,China,36.71.225.79
+T1270,Malware,Zeus,Network,High,Web,2024-03-21,Resolved,UK,7.54.130.67
+T1271,Ransomware,BadRabbit,Network,Low,Web,2020-11-17,Ongoing,UK,18.153.200.27
+T1272,Malware,WannaCry,Linux,Low,Social Engineering,2025-08-25,Ongoing,Iran,121.80.180.131
+T1273,Malware,Zeus,Web Application,Low,Network,2023-06-10,Mitigated,Germany,172.151.98.116
+T1274,Ransomware,Zeus,Windows,High,Social Engineering,2025-03-13,Resolved,North Korea,179.112.120.155
+T1275,Insider Threat,Ryuk,Linux,Medium,Web,2024-08-06,Mitigated,USA,203.241.15.203
+T1276,Insider Threat,WannaCry,IoT,High,Network,2024-05-31,Ongoing,France,96.98.105.216
+T1277,DDoS,Dridex,Windows,Low,Malicious Link,2022-10-05,Open,Iran,143.193.184.154
+T1278,Ransomware,WannaCry,Linux,High,Email,2022-12-15,Resolved,China,117.28.218.230
+T1279,Malware,WannaCry,Network,Critical,Email,2021-02-24,Resolved,France,192.58.130.138
+T1280,Ransomware,NotPetya,MacOS,Critical,USB,2024-05-31,Ongoing,Brazil,221.48.79.46
+T1281,Malware,Emotet,Linux,Low,Malicious Link,2024-05-01,Open,Brazil,67.159.73.191
+T1282,Malware,Dridex,Windows,Low,Web,2021-01-08,Resolved,UK,47.24.60.24
+T1283,Insider Threat,Dridex,Windows,High,Network,2022-10-31,Mitigated,UK,111.8.198.112
+T1284,Insider Threat,Locky,Web Application,Low,Social Engineering,2024-07-09,Resolved,France,202.61.12.248
+T1285,DDoS,Emotet,Linux,High,Malicious Link,2025-02-22,Resolved,China,156.194.71.86
+T1286,Malware,TrickBot,Web Application,High,Network,2025-04-28,Resolved,Iran,144.98.177.248
+T1287,Ransomware,Emotet,IoT,High,Malicious Link,2020-11-22,Resolved,USA,143.242.63.13
+T1288,Phishing,BadRabbit,Windows,Medium,Email,2023-01-18,Open,USA,199.214.182.89
+T1289,DDoS,Ryuk,Web Application,High,Web,2024-04-14,Resolved,China,56.106.244.167
+T1290,Ransomware,Emotet,Network,Medium,Network,2021-12-21,Mitigated,Brazil,188.118.52.160
+T1291,DDoS,Dridex,Windows,Medium,Web,2023-10-03,Mitigated,USA,200.139.92.197
+T1292,Spyware,Locky,IoT,Low,Web,2024-03-29,Mitigated,Russia,179.235.134.78
+T1293,Phishing,Zeus,MacOS,Critical,Email,2021-10-08,Resolved,Iran,13.188.206.204
+T1294,APT,BadRabbit,MacOS,Low,USB,2023-03-29,Ongoing,France,167.61.37.180
+T1295,APT,Zeus,IoT,Low,Web,2020-11-03,Ongoing,UK,49.201.232.154
+T1296,DDoS,NotPetya,IoT,Low,Email,2022-04-25,Mitigated,Brazil,55.255.124.30
+T1297,APT,BadRabbit,Network,Medium,Web,2022-01-21,Mitigated,North Korea,117.161.228.10
+T1298,Ransomware,Zeus,Linux,High,Web,2021-09-21,Ongoing,USA,126.170.73.69
+T1299,Ransomware,NotPetya,IoT,Medium,Email,2021-07-06,Ongoing,UK,139.51.104.216
+T1300,DDoS,BadRabbit,Windows,Low,USB,2022-03-31,Ongoing,India,29.241.203.168
+T1301,Insider Threat,Zeus,Linux,High,Network,2025-03-30,Resolved,UK,164.160.42.9
+T1302,Phishing,Zeus,Windows,High,Web,2023-06-06,Mitigated,USA,7.164.13.215
+T1303,Insider Threat,BadRabbit,Network,High,USB,2024-07-28,Mitigated,UK,145.239.136.68
+T1304,DDoS,WannaCry,Web Application,Medium,Web,2023-02-22,Resolved,China,90.69.193.26
+T1305,Ransomware,Ryuk,MacOS,Low,Email,2022-10-13,Mitigated,North Korea,69.158.68.223
+T1306,Ransomware,Emotet,MacOS,Critical,Network,2022-03-23,Resolved,USA,110.254.81.129
+T1307,Ransomware,Locky,IoT,Medium,Web,2024-09-21,Ongoing,Russia,54.83.65.119
+T1308,Spyware,Dridex,IoT,Low,Social Engineering,2023-06-19,Ongoing,UK,151.93.186.12
+T1309,Phishing,Emotet,Web Application,Medium,Malicious Link,2022-06-26,Resolved,France,110.40.206.26
+T1310,Spyware,Emotet,IoT,Medium,Social Engineering,2022-09-28,Open,USA,65.254.86.173
+T1311,Malware,Emotet,IoT,High,Email,2020-10-09,Mitigated,Brazil,83.170.55.189
+T1312,Malware,Emotet,Web Application,High,Web,2022-04-20,Resolved,China,114.131.103.75
+T1313,DDoS,Zeus,IoT,Critical,Malicious Link,2023-10-22,Resolved,North Korea,190.38.212.85
+T1314,APT,Ryuk,Windows,Medium,Web,2023-06-28,Mitigated,Germany,203.2.118.158
+T1315,Spyware,TrickBot,MacOS,Critical,Network,2023-01-09,Mitigated,USA,187.239.218.214
+T1316,APT,Locky,Web Application,Critical,Email,2023-07-21,Ongoing,Brazil,210.70.182.51
+T1317,APT,BadRabbit,Network,Critical,Malicious Link,2025-05-04,Resolved,Russia,208.222.23.50
+T1318,Insider Threat,Locky,Windows,Medium,Web,2021-04-03,Ongoing,Iran,123.82.175.215
+T1319,Malware,Locky,Network,Medium,Email,2022-11-06,Ongoing,Iran,80.77.138.161
+T1320,Ransomware,Ryuk,Linux,Medium,Network,2023-08-16,Open,Iran,70.41.232.75
+T1321,Insider Threat,BadRabbit,Linux,Low,Web,2025-05-05,Mitigated,Brazil,189.249.70.148
+T1322,Spyware,WannaCry,Windows,High,Web,2022-05-23,Mitigated,France,107.254.254.208
+T1323,Insider Threat,Ryuk,Linux,Critical,Web,2024-11-13,Ongoing,Iran,156.50.151.116
+T1324,Phishing,Emotet,Web Application,High,Malicious Link,2023-01-21,Open,Iran,8.206.146.96
+T1325,Malware,WannaCry,Web Application,Low,Network,2025-09-02,Ongoing,India,64.48.109.19
+T1326,APT,Locky,Web Application,High,Social Engineering,2021-12-09,Ongoing,Brazil,193.48.114.95
+T1327,Ransomware,Zeus,IoT,Critical,Malicious Link,2022-01-13,Resolved,Russia,144.171.157.41
+T1328,Malware,BadRabbit,IoT,High,Web,2021-06-11,Mitigated,China,214.198.187.191
+T1329,Malware,NotPetya,Windows,Critical,Malicious Link,2023-11-13,Open,France,131.47.152.224
+T1330,DDoS,Zeus,Windows,Medium,Social Engineering,2021-09-22,Open,Brazil,89.177.211.141
+T1331,Spyware,Emotet,Linux,High,Malicious Link,2023-12-30,Mitigated,India,62.53.48.213
+T1332,Phishing,Locky,MacOS,High,USB,2022-09-09,Resolved,France,75.51.201.160
+T1333,DDoS,WannaCry,Network,Low,Social Engineering,2024-09-22,Ongoing,Germany,160.35.233.154
+T1334,Malware,BadRabbit,IoT,Medium,Email,2021-10-20,Resolved,Brazil,131.232.17.241
+T1335,Spyware,NotPetya,Linux,High,Social Engineering,2024-05-07,Resolved,Russia,114.156.188.26
+T1336,DDoS,Emotet,MacOS,Critical,Web,2024-02-11,Open,UK,201.149.182.233
+T1337,Phishing,TrickBot,Network,Low,Email,2023-03-18,Open,Germany,112.228.20.235
+T1338,DDoS,Emotet,Web Application,High,Email,2023-03-28,Mitigated,India,180.166.137.13
+T1339,Ransomware,Dridex,Linux,Critical,Social Engineering,2021-03-13,Ongoing,India,70.67.120.96
+T1340,Spyware,TrickBot,Web Application,Medium,Social Engineering,2021-03-20,Open,UK,24.185.159.180
+T1341,Ransomware,Locky,Linux,High,Network,2022-05-25,Ongoing,Iran,61.206.178.210
+T1342,Phishing,TrickBot,Web Application,Low,USB,2024-11-07,Ongoing,Brazil,46.232.68.153
+T1343,DDoS,Emotet,Windows,High,Malicious Link,2024-03-07,Resolved,France,51.34.53.67
+T1344,DDoS,WannaCry,Linux,High,Email,2022-03-01,Ongoing,Iran,112.254.170.236
+T1345,Spyware,WannaCry,MacOS,Medium,Social Engineering,2024-02-21,Open,China,82.147.104.188
+T1346,Spyware,TrickBot,Linux,High,Malicious Link,2023-02-05,Resolved,Iran,11.56.134.139
+T1347,Ransomware,Ryuk,IoT,Medium,USB,2023-10-25,Open,India,24.36.111.114
+T1348,APT,TrickBot,IoT,Critical,Network,2024-06-05,Ongoing,Germany,89.223.109.2
+T1349,APT,Zeus,IoT,Low,USB,2023-03-07,Mitigated,Germany,60.121.32.71
+T1350,Malware,Dridex,Web Application,High,Social Engineering,2024-02-07,Resolved,North Korea,177.154.163.114
+T1351,Malware,Ryuk,Windows,Medium,USB,2020-10-27,Open,China,199.46.16.187
+T1352,Ransomware,TrickBot,MacOS,Critical,Network,2021-07-22,Open,Germany,55.208.83.25
+T1353,Malware,WannaCry,Web Application,Medium,Web,2024-11-21,Resolved,Brazil,4.175.117.68
+T1354,Spyware,WannaCry,Linux,Medium,Email,2021-03-25,Resolved,Iran,15.218.252.176
+T1355,Spyware,Ryuk,Web Application,High,Email,2020-12-21,Ongoing,UK,121.38.48.212
+T1356,DDoS,Emotet,MacOS,Medium,Network,2025-04-13,Ongoing,China,2.13.67.143
+T1357,Ransomware,NotPetya,IoT,Medium,USB,2023-03-22,Mitigated,China,9.156.81.59
+T1358,Spyware,Dridex,Windows,Medium,Malicious Link,2022-03-22,Ongoing,North Korea,22.243.169.26
+T1359,Insider Threat,Locky,IoT,High,Email,2022-05-03,Open,France,94.147.0.241
+T1360,Ransomware,Ryuk,Network,High,USB,2024-01-26,Open,North Korea,217.219.197.125
+T1361,Insider Threat,BadRabbit,MacOS,High,Web,2022-08-04,Ongoing,Germany,73.82.232.26
+T1362,Insider Threat,BadRabbit,Web Application,Critical,USB,2021-09-17,Open,USA,181.198.109.38
+T1363,Insider Threat,NotPetya,Linux,Medium,Social Engineering,2021-09-25,Resolved,North Korea,99.84.165.14
+T1364,Insider Threat,Dridex,Linux,Low,Network,2021-09-11,Resolved,Iran,74.47.172.248
+T1365,APT,Ryuk,Web Application,Medium,USB,2022-09-29,Mitigated,France,78.41.35.64
+T1366,Spyware,Dridex,Network,Medium,Network,2025-07-22,Ongoing,China,152.167.51.229
+T1367,Spyware,Dridex,IoT,Critical,Email,2022-05-28,Resolved,Iran,61.212.133.36
+T1368,Ransomware,NotPetya,MacOS,Medium,Network,2020-12-16,Mitigated,India,98.211.255.175
+T1369,DDoS,NotPetya,Windows,Critical,Social Engineering,2022-05-03,Resolved,China,40.140.25.51
+T1370,Malware,TrickBot,Network,Low,Web,2023-05-01,Ongoing,North Korea,69.14.158.147
+T1371,Spyware,Emotet,IoT,Low,Email,2024-02-11,Resolved,Brazil,134.118.26.97
+T1372,Spyware,BadRabbit,Linux,High,Web,2022-06-08,Resolved,India,84.51.211.113
+T1373,Phishing,Ryuk,IoT,Critical,Malicious Link,2023-05-30,Mitigated,China,159.172.159.133
+T1374,Ransomware,TrickBot,Windows,Low,Social Engineering,2021-10-02,Resolved,North Korea,74.39.13.6
+T1375,APT,Dridex,MacOS,Medium,Malicious Link,2021-06-13,Open,Germany,170.117.156.220
+T1376,Spyware,Emotet,Windows,High,Email,2021-07-29,Mitigated,USA,136.131.111.11
+T1377,DDoS,Ryuk,IoT,Critical,Web,2020-10-06,Ongoing,Iran,129.127.110.100
+T1378,Malware,Ryuk,Linux,High,Email,2025-06-13,Mitigated,China,113.55.200.241
+T1379,Ransomware,Locky,Network,High,Network,2023-04-26,Open,North Korea,186.90.13.34
+T1380,Phishing,TrickBot,Network,Medium,Malicious Link,2025-09-16,Open,France,60.121.101.191
+T1381,Malware,TrickBot,IoT,High,Network,2023-03-29,Mitigated,Iran,18.88.218.70
+T1382,DDoS,Emotet,MacOS,Critical,Network,2021-08-15,Mitigated,UK,105.88.252.241
+T1383,Insider Threat,NotPetya,Windows,Critical,Network,2024-08-16,Resolved,Germany,115.225.25.157
+T1384,Spyware,TrickBot,Network,High,Network,2024-08-30,Mitigated,China,121.157.1.24
+T1385,APT,Ryuk,Linux,High,Web,2022-08-15,Mitigated,Russia,6.121.194.122
+T1386,APT,Emotet,Linux,Low,Web,2025-07-25,Ongoing,India,137.23.186.255
+T1387,APT,Zeus,Linux,Low,Malicious Link,2021-11-16,Resolved,China,112.40.141.110
+T1388,Ransomware,Zeus,Network,Low,Malicious Link,2024-04-21,Resolved,USA,15.209.74.175
+T1389,Phishing,NotPetya,MacOS,Critical,Network,2023-04-05,Mitigated,China,88.221.74.112
+T1390,Insider Threat,Dridex,Network,Critical,Malicious Link,2024-10-13,Ongoing,France,173.172.63.189
+T1391,DDoS,BadRabbit,Network,High,Malicious Link,2024-12-21,Open,Iran,101.43.139.85
+T1392,Spyware,Dridex,Linux,Medium,Email,2021-12-05,Mitigated,Iran,17.191.72.205
+T1393,Phishing,TrickBot,Network,High,Network,2023-01-28,Mitigated,China,53.165.235.31
+T1394,Ransomware,Dridex,Windows,High,Network,2023-02-12,Mitigated,UK,209.22.130.240
+T1395,Phishing,TrickBot,IoT,High,Malicious Link,2023-10-20,Ongoing,Russia,4.217.155.127
+T1396,Phishing,TrickBot,IoT,Low,USB,2022-04-19,Mitigated,India,149.125.206.216
+T1397,Malware,Dridex,Windows,High,Network,2021-06-21,Ongoing,Germany,134.20.237.185
+T1398,Spyware,Locky,Linux,Medium,Web,2024-04-08,Ongoing,Russia,41.223.163.138
+T1399,Phishing,TrickBot,Network,Medium,Email,2025-07-27,Resolved,Iran,163.80.127.192
+T1400,Insider Threat,Zeus,MacOS,Critical,Web,2023-11-04,Mitigated,France,71.164.58.138
+T1401,APT,Zeus,Network,High,Network,2024-06-20,Ongoing,India,75.35.107.127
+T1402,Malware,Zeus,MacOS,Low,Social Engineering,2024-01-28,Ongoing,France,191.131.41.133
+T1403,Insider Threat,TrickBot,Linux,Low,Email,2023-01-13,Resolved,USA,144.45.230.43
+T1404,DDoS,TrickBot,Windows,Critical,USB,2025-02-17,Mitigated,USA,41.154.107.4
+T1405,Malware,BadRabbit,Network,Critical,Email,2024-03-05,Resolved,Germany,65.94.6.163
+T1406,APT,Emotet,IoT,Low,Email,2024-03-26,Mitigated,North Korea,188.232.186.0
+T1407,Spyware,Dridex,Linux,Low,USB,2025-04-08,Resolved,USA,57.199.138.205
+T1408,Ransomware,WannaCry,Web Application,Low,Malicious Link,2022-09-09,Resolved,China,148.200.2.183
+T1409,Ransomware,BadRabbit,Web Application,Medium,Malicious Link,2020-10-21,Ongoing,Russia,222.71.176.64
+T1410,DDoS,BadRabbit,Web Application,Low,Web,2020-10-07,Mitigated,France,130.174.221.112
+T1411,Ransomware,TrickBot,Web Application,Critical,Email,2025-10-04,Ongoing,North Korea,135.23.221.38
+T1412,Ransomware,BadRabbit,IoT,Critical,Network,2022-04-05,Open,India,73.67.22.121
+T1413,Insider Threat,Locky,Windows,Critical,Web,2020-11-06,Mitigated,Russia,106.150.247.45
+T1414,DDoS,BadRabbit,Web Application,Low,Email,2022-08-12,Mitigated,China,211.198.3.70
+T1415,APT,NotPetya,Web Application,Critical,USB,2021-05-16,Mitigated,Germany,188.119.211.96
+T1416,Spyware,BadRabbit,Web Application,Low,Network,2023-01-07,Mitigated,France,52.88.14.154
+T1417,Insider Threat,BadRabbit,Web Application,Low,Email,2025-01-07,Ongoing,India,174.177.21.251
+T1418,Spyware,Zeus,IoT,High,Network,2022-02-24,Open,USA,106.225.173.35
+T1419,DDoS,NotPetya,Windows,Low,Social Engineering,2023-04-09,Open,Germany,125.156.4.176
+T1420,Phishing,BadRabbit,Web Application,Medium,Email,2025-02-05,Ongoing,North Korea,83.58.41.65
+T1421,Ransomware,Dridex,IoT,Critical,Social Engineering,2021-05-14,Resolved,China,161.194.196.212
+T1422,Ransomware,Zeus,IoT,Low,Web,2021-02-04,Resolved,India,26.235.165.208
+T1423,APT,Locky,Linux,Critical,Network,2020-10-14,Resolved,Russia,9.141.205.69
+T1424,Malware,WannaCry,Linux,Medium,Email,2025-08-04,Mitigated,Brazil,42.179.220.217
+T1425,Malware,BadRabbit,Web Application,Low,Web,2022-01-24,Resolved,India,30.5.145.87
+T1426,Malware,Ryuk,Windows,Low,Network,2022-03-25,Ongoing,Russia,111.213.111.38
+T1427,DDoS,Emotet,Web Application,Critical,Email,2023-12-25,Mitigated,Germany,36.244.34.226
+T1428,Phishing,Emotet,Web Application,Medium,Network,2024-02-29,Open,Russia,65.23.104.66
+T1429,Spyware,Locky,IoT,Medium,USB,2020-11-08,Mitigated,USA,223.99.184.127
+T1430,APT,Locky,MacOS,Low,Social Engineering,2025-09-18,Mitigated,India,164.242.44.140
+T1431,Malware,TrickBot,Web Application,Critical,Web,2023-05-09,Open,Germany,66.97.19.89
+T1432,Ransomware,Locky,Windows,High,Network,2023-06-05,Mitigated,Iran,84.25.9.230
+T1433,Insider Threat,NotPetya,Windows,High,Malicious Link,2024-12-27,Open,North Korea,43.214.73.21
+T1434,Malware,WannaCry,Network,High,Malicious Link,2025-07-24,Open,Russia,188.174.207.87
+T1435,Phishing,WannaCry,Network,Critical,Social Engineering,2023-05-17,Open,China,70.65.210.168
+T1436,APT,Emotet,Windows,High,Email,2023-10-18,Ongoing,Russia,175.153.218.76
+T1437,Spyware,TrickBot,Linux,Low,Web,2024-09-10,Open,Germany,36.208.104.27
+T1438,Ransomware,NotPetya,IoT,Critical,Email,2023-06-05,Mitigated,North Korea,155.147.70.49
+T1439,DDoS,Ryuk,Linux,High,USB,2024-08-22,Mitigated,Russia,118.47.135.215
+T1440,APT,WannaCry,Linux,Low,Malicious Link,2023-07-02,Mitigated,Germany,89.76.78.117
+T1441,Phishing,Dridex,IoT,Critical,USB,2022-10-05,Mitigated,Germany,210.179.241.106
+T1442,Ransomware,Emotet,Web Application,High,USB,2025-05-08,Open,France,151.41.236.66
+T1443,APT,WannaCry,IoT,Medium,Network,2022-07-19,Open,France,149.5.213.198
+T1444,Ransomware,Dridex,IoT,Medium,Social Engineering,2021-06-19,Open,India,113.162.52.251
+T1445,Malware,NotPetya,Windows,High,Web,2021-02-25,Open,Brazil,187.128.250.249
+T1446,Spyware,BadRabbit,Linux,Low,USB,2024-10-22,Ongoing,Russia,91.0.111.227
+T1447,Spyware,Zeus,MacOS,Medium,Malicious Link,2022-11-08,Open,Brazil,87.84.40.181
+T1448,DDoS,NotPetya,Network,Critical,Web,2025-01-25,Resolved,UK,2.20.230.62
+T1449,DDoS,BadRabbit,Network,High,Social Engineering,2021-12-20,Open,India,118.123.139.105
+T1450,APT,Emotet,Network,High,Email,2024-12-06,Mitigated,Germany,153.28.254.99
+T1451,DDoS,BadRabbit,IoT,Critical,Web,2024-11-18,Resolved,China,169.136.196.174
+T1452,Malware,BadRabbit,Linux,Critical,Social Engineering,2023-04-27,Ongoing,North Korea,95.118.253.151
+T1453,Insider Threat,Locky,Network,High,Email,2024-10-15,Mitigated,Russia,94.173.33.79
+T1454,Phishing,NotPetya,Web Application,High,Social Engineering,2021-05-15,Mitigated,UK,2.92.174.193
+T1455,APT,Dridex,MacOS,Critical,Email,2020-10-12,Ongoing,India,76.105.76.10
+T1456,Insider Threat,NotPetya,IoT,Low,Email,2024-02-23,Open,France,167.238.80.171
+T1457,Phishing,NotPetya,Linux,Low,Web,2025-09-12,Ongoing,India,47.231.40.197
+T1458,APT,Zeus,Web Application,Critical,Email,2023-11-01,Mitigated,North Korea,64.130.169.248
+T1459,Malware,TrickBot,IoT,Critical,Network,2023-04-07,Open,Iran,178.27.35.147
+T1460,Ransomware,TrickBot,Web Application,High,Malicious Link,2024-11-25,Ongoing,USA,161.140.69.28
+T1461,Phishing,BadRabbit,MacOS,Medium,Web,2024-09-25,Mitigated,Russia,222.150.91.205
+T1462,Malware,Locky,MacOS,Medium,USB,2021-01-08,Mitigated,India,12.50.33.184
+T1463,DDoS,Ryuk,MacOS,Medium,Web,2025-08-15,Open,France,17.174.148.116
+T1464,DDoS,Dridex,MacOS,High,Malicious Link,2023-03-06,Open,North Korea,187.122.56.180
+T1465,APT,Dridex,Network,Low,Email,2024-05-21,Ongoing,China,197.36.217.165
+T1466,Spyware,Ryuk,Network,High,Web,2025-03-27,Mitigated,USA,146.83.94.94
+T1467,Phishing,WannaCry,Web Application,Critical,Malicious Link,2025-02-23,Mitigated,India,164.58.68.156
+T1468,Phishing,BadRabbit,Linux,High,Malicious Link,2023-10-13,Open,Germany,162.196.126.98
+T1469,DDoS,Zeus,Web Application,Critical,Social Engineering,2021-07-11,Mitigated,North Korea,61.242.45.72
+T1470,Spyware,Zeus,Web Application,Low,Social Engineering,2021-02-04,Ongoing,North Korea,12.3.29.206
+T1471,APT,NotPetya,Linux,Low,Social Engineering,2021-10-07,Resolved,Russia,92.166.199.42
+T1472,Phishing,TrickBot,Network,High,Network,2021-06-22,Ongoing,India,212.81.127.96
+T1473,Ransomware,WannaCry,Windows,Low,Email,2024-03-11,Resolved,Germany,124.88.245.160
+T1474,Ransomware,TrickBot,IoT,Critical,Email,2024-05-29,Open,Iran,188.151.203.232
+T1475,Ransomware,Zeus,IoT,Medium,Social Engineering,2022-10-24,Resolved,China,137.21.97.198
+T1476,Phishing,Dridex,MacOS,High,USB,2023-07-25,Mitigated,USA,48.231.88.253
+T1477,Ransomware,Ryuk,Web Application,Medium,Social Engineering,2024-03-03,Mitigated,Brazil,188.40.73.132
+T1478,Insider Threat,WannaCry,MacOS,Critical,Network,2022-03-16,Open,North Korea,68.163.131.199
+T1479,Malware,TrickBot,MacOS,Medium,Malicious Link,2023-06-20,Resolved,India,116.117.172.175
+T1480,Spyware,BadRabbit,Windows,Medium,Malicious Link,2025-02-25,Resolved,UK,131.204.217.103
+T1481,Insider Threat,NotPetya,Web Application,High,Malicious Link,2022-09-18,Resolved,North Korea,181.215.237.179
+T1482,Ransomware,TrickBot,Windows,Critical,Malicious Link,2023-08-29,Resolved,North Korea,108.32.195.166
+T1483,Insider Threat,NotPetya,Windows,Low,Malicious Link,2021-11-07,Ongoing,France,56.75.72.68
+T1484,Spyware,BadRabbit,Network,Medium,Email,2024-04-03,Resolved,France,85.145.249.85
+T1485,APT,Dridex,Linux,High,Social Engineering,2022-02-27,Ongoing,India,120.82.26.86
+T1486,DDoS,Emotet,Network,Low,USB,2021-12-23,Mitigated,France,110.168.76.38
+T1487,Ransomware,Ryuk,Network,Medium,USB,2021-01-13,Ongoing,USA,180.85.180.124
+T1488,Spyware,Locky,IoT,High,Network,2021-05-27,Ongoing,USA,58.103.229.20
+T1489,Phishing,Zeus,Linux,Critical,Email,2021-03-14,Resolved,India,163.167.41.152
+T1490,Phishing,WannaCry,Network,Medium,Network,2024-07-10,Resolved,Russia,41.10.49.209
+T1491,Ransomware,WannaCry,Linux,Critical,USB,2021-04-04,Open,Iran,84.42.206.45
+T1492,Insider Threat,WannaCry,Linux,High,USB,2023-12-07,Open,China,152.244.0.234
+T1493,DDoS,Dridex,MacOS,Low,Social Engineering,2021-10-20,Resolved,Russia,210.109.169.244
+T1494,Malware,NotPetya,Web Application,Medium,Email,2022-12-10,Mitigated,India,135.180.195.252
+T1495,Phishing,Emotet,Windows,Low,Social Engineering,2021-06-08,Ongoing,Germany,205.144.3.62
+T1496,DDoS,NotPetya,Network,Medium,Web,2024-09-17,Open,China,200.109.244.40
+T1497,Spyware,NotPetya,Linux,Medium,Malicious Link,2025-02-04,Resolved,Russia,115.5.14.178
+T1498,Spyware,Emotet,Network,Critical,Email,2023-03-07,Mitigated,Brazil,43.152.211.40
+T1499,APT,WannaCry,Linux,High,Malicious Link,2025-01-21,Resolved,North Korea,2.39.205.215
